@@ -144,17 +144,18 @@ The current prototype follows this workflow:
 
 ## Installation and Usage
 
-### Prerequisites
+### Requirements
 
 - Windows 10/11
 - Python 3.x
-- Ollama
-- A compatible Qwen model
+- minimum 8GB Of ram
+- 20-30 GB of free ssd
+- A dedicated graphics card is preferred(responses may slow if its fully depends on cpu)
 
 ### 1. Install Ollama on windows
 
 Download and install Ollama through Powershell:
-
+(you can also download it from the official website) 
 ```powershell 
 irm https://ollama.com/install.ps1 | iex
 ```
@@ -181,7 +182,7 @@ python -m pip install ollama
 ```
 (if you doesn't have python install it first) 
 
-### 5. open a python editor and paste the following python code and save in any name you like:
+### 5. open a python editor and paste the following python code and save it in any name you like:
 
 ```code
 from ollama import chat
@@ -265,7 +266,7 @@ if __name__ == "__main__":
 ### 5.execute the python file & Follow the terminal instructions to submit a security alert and view the generated analysis.
 
 *Notes:This programme uses quen 3.5 model if you are using a different model change it in the python file.
-ensure you are installed python on your device, response generation may slow according to your spec especially when ollama fully depends on cpu not on gpu.using lower versions may help to reduce response time type the below command to check the usage status*
+ensure you are installed python on your device, response generation may slow according to your pc spec especially when ollama fully depends on cpu not on gpu. using lower llm versions may help to reduce response time. type the below command to check the usage status*
 ```powershell 
 ollama ps
 ```

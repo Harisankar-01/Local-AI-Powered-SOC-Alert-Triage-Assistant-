@@ -80,10 +80,11 @@ The current prototype follows this workflow:
 
 ## Example Use Case
 
-**Scenario:** Multiple failed authentication attempts against a Windows Server administrator account.
+**Scenario:** Suspicious LOLBin execution with remote payload
 
-## Sample Input:{
+## Sample Input:
 ```code
+{
   "sid": "scheduler__admin__search__RMD5h8i9j0k1l2m3n4o5_at_1798702500_108",
   "search_name": "Suspicious LOLBin Execution with Remote Payload",
   "app": "search",
